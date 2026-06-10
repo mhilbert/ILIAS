@@ -215,6 +215,10 @@ il.TestPlayerQuestionEditControl = new function() {
         refreshAnswerStatusView();
     };
 
+    this.getAnswerChanged = function () {
+        return answerChanged;
+    }
+
     /**
      * Save the form when the working time of the test is reached
      * @public

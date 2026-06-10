@@ -194,7 +194,8 @@ class assOrderingHorizontal extends assQuestion implements ilObjQuestionScoringA
         ?int $pass = null,
         bool $authorized = true
     ): bool {
-        if ($this->questionpool_request->raw('test_answer_changed') === null) {
+        if ($this->questionpool_request->raw('test_answer_changed')  == 0 ||
+            $this->questionpool_request->raw('test_answer_changed') === null) {
             return true;
         }
 
